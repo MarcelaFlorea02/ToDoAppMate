@@ -13,7 +13,7 @@ create table Tasks
 Id int identity(1,1) primary key, 
 Title varchar(200) not null, 
 Description varchar(1000) null, 
-CataegoryId int not null references Categories(Id), 
+CategoryId int not null references Categories(Id), 
 DueDate date null, 
 IsCompleted bit not null default 0 
 )
